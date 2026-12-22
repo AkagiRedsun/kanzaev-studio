@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanzaev Studio — дизайн и разработка сайтов</title>
+  <meta name="description" content="Kanzaev Studio: дизайн и разработка сайтов, которые продают и приводят клиентов. Лендинги, корпоративные сайты, интернет-магазины, редизайн.">
+  <meta name="theme-color" content="#090a0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23c9ff4f'/%3E%3Cpath d='M16 7v6M16 19v6M9.5 11.5l5.2 3M17.3 17.5l5.2 3M22.5 11.5l-5.2 3M14.7 17.5l-5.2 3' stroke='%230b0f05' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ===================== ШАПКА ===================== -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Kanzaev Studio — наверх">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <path d="M16 7v6M16 19v6M9.5 11.5l5.2 3M17.3 17.5l5.2 3M22.5 11.5l-5.2 3M14.7 17.5l-5.2 3" stroke="#0b0f05" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo__text" data-site="brand">Kanzaev Studio</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#process">Как я работаю</a>
+        <a href="#work">Работы</a>
+        <a href="#pricing">Цены</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn--accent nav__cta" href="#contact">Обсудить проект</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--accent btn--sm header__cta" href="#contact">Обсудить проект</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== ПЕРВЫЙ ЭКРАН ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span>Дизайн и разработка сайтов</p>
+          <h1 class="hero__title reveal" id="hero-title" style="--delay:80ms">
+            Сайты, которые <span class="grad">продают</span> и приводят клиентов
+          </h1>
+          <p class="hero__lead reveal" style="--delay:160ms">
+            Проектирую, рисую и собираю сайты для бизнеса: от лендинга до интернет-магазина.
+            Понятная структура, аккуратный дизайн и скорость — чтобы посетитель быстро понял,
+            что вы предлагаете, и оставил заявку.
+          </p>
+          <div class="hero__actions reveal" style="--delay:240ms">
+            <a class="btn btn--accent" href="#work">
+              Смотреть работы
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">Написать мне</a>
+          </div>
+          <p class="hero__note reveal" style="--delay:320ms">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Отвечаю лично, без менеджеров и посредников
+          </p>
+        </div>
+
+        <div class="hero__visual reveal" style="--delay:200ms" aria-hidden="true">
+          <div class="orb orb--violet"></div>
+          <div class="orb orb--lime"></div>
+
+          <div class="mock">
+            <div class="mock__bar">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mock__body">
+              <div class="mock__hero">
+                <div class="sk sk--pill"></div>
+                <div class="sk sk--title"></div>
+                <div class="sk sk--title sk--short"></div>
+                <div class="sk sk--line"></div>
+                <div class="sk sk--line sk--xs"></div>
+                <div class="sk sk--btn"></div>
+              </div>
+              <div class="mock__tiles">
+                <div class="mock__tile mock__tile--a"></div>
+                <div class="mock__tile mock__tile--b"></div>
+                <div class="mock__tile mock__tile--c"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chip chip--1"><i></i>Дизайн</div>
+          <div class="chip chip--2"><i></i>Прототип</div>
+          <div class="chip chip--3"><i></i>Запуск</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== УСЛУГИ ===================== -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span>Услуги</p>
+          <h2 class="section__title reveal" id="services-title" style="--delay:80ms">Что я делаю</h2>
+          <p class="section__lead reveal" style="--delay:160ms">
+            Беру задачу целиком: от структуры и текстов до вёрстки и запуска на хостинге.
+            Или подключаюсь к проекту на том этапе, где нужна помощь.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M7 14h6M7 17h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Лендинг</h3>
+            <p>Одностраничник под одну услугу или продукт. Структура, которая ведёт к заявке, убедительные тексты и быстрая загрузка.</p>
+          </article>
+
+          <article class="card service reveal" style="--delay:80ms">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 21V8l7-4v17M11 21V10l9-4v15M2 21h20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 11h1M7 14h1M7 17h1M15 12h1M15 15h1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Корпоративный сайт</h3>
+            <p>Многостраничный сайт компании: услуги, кейсы, команда, контакты. Выглядит солидно и объясняет, чем вы лучше других.</p>
+          </article>
+
+          <article class="card service reveal" style="--delay:160ms">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 4h2l2.2 11.2a2 2 0 002 1.6h7.6a2 2 0 002-1.6L20.5 8H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="20" r="1.4" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="20" r="1.4" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <h3>Интернет-магазин</h3>
+            <p>Каталог с категориями, карточками товаров, корзиной и оформлением заказа. Удобно покупать с телефона и легко управлять.</p>
+          </article>
+
+          <article class="card service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M20 11a8 8 0 10-2.3 6.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Редизайн сайта</h3>
+            <p>Перерисую устаревший сайт: современный вид, понятная навигация, нормальные тексты. Сохраняю то, что уже работает.</p>
+          </article>
+
+          <article class="card service reveal" style="--delay:80ms">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l3 6 6.5 1-4.7 4.6 1.1 6.4L12 18l-5.9 3 1.1-6.4L2.5 10 9 9l3-6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Дизайн в Figma</h3>
+            <p>Прототип и макет для вашего проекта или команды разработки. Аккуратные компоненты, адаптивы и всё, что нужно для вёрстки.</p>
+          </article>
+
+          <article class="card service reveal" style="--delay:160ms">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a4.5 4.5 0 00-6 6L3 18v3h3l5.7-5.7a4.5 4.5 0 006-6L15 12l-3-3 2.7-2.7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Уход и доработка сайта</h3>
+            <p>Обновить тексты и цены, добавить блок или страницу, поправить вёрстку на телефоне. Быстро и без переделки всего сайта.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== КАК Я РАБОТАЮ ===================== -->
+    <section class="section section--soft" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span>Процесс</p>
+          <h2 class="section__title reveal" id="process-title" style="--delay:80ms">Как я работаю</h2>
+          <p class="section__lead reveal" style="--delay:160ms">
+            Четыре понятных шага. Вы всегда знаете, что происходит сейчас и что будет дальше.
+          </p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Заявка и бриф</h3>
+            <p>Обсуждаем задачу, аудиторию и цель сайта. Я задаю вопросы, вы отвечаете в удобном темпе. На выходе — понятное ТЗ и сроки.</p>
+          </li>
+          <li class="step reveal" style="--delay:90ms">
+            <span class="step__num">02</span>
+            <h3>Прототип и дизайн</h3>
+            <p>Сначала структура: какие блоки и в каком порядке. Затем визуал в Figma. Показываю макет, вы вносите правки, утверждаем финальный вариант.</p>
+          </li>
+          <li class="step reveal" style="--delay:180ms">
+            <span class="step__num">03</span>
+            <h3>Вёрстка и запуск</h3>
+            <p>Собираю сайт, проверяю на телефонах и компьютерах, подключаю домен и хостинг. Настраиваю формы, чтобы заявки не терялись.</p>
+          </li>
+          <li class="step reveal" style="--delay:270ms">
+            <span class="step__num">04</span>
+            <h3>Поддержка</h3>
+            <p>После запуска остаюсь на связи: помогаю с правками, подсказываю, как обновлять контент, и дорабатываю сайт по мере роста бизнеса.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== ПОРТФОЛИО ===================== -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="eyebrow reveal"><span class="eyebrow__dot"></span>Портфолио</p>
+            <h2 class="section__title reveal" id="work-title" style="--delay:80ms">Работы</h2>
+          </div>
+          <p class="section__lead reveal" style="--delay:160ms">
+            Ниже — примеры-заглушки. Замените их на свои проекты: обложку, название, тип и год.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card project reveal">
+            <a class="project__thumb thumb thumb--1" href="#contact" aria-label="Проект 01 — обсудить похожий проект">
+              <span class="thumb__shape thumb__shape--a"></span>
+              <span class="thumb__shape thumb__shape--b"></span>
+              <span class="thumb__label">Ваша работа</span>
+            </a>
+            <div class="project__meta"><span>Лендинг</span><span>2025</span></div>
+            <h3>Проект 01</h3>
+            <p>Название и описание проекта — замените на свои.</p>
+          </article>
+
+          <article class="card project reveal" style="--delay:80ms">
+            <a class="project__thumb thumb thumb--2" href="#contact" aria-label="Проект 02 — обсудить похожий проект">
+              <span class="thumb__shape thumb__shape--a"></span>
+              <span class="thumb__shape thumb__shape--b"></span>
+              <span class="thumb__label">Ваша работа</span>
+            </a>
+            <div class="project__meta"><span>Корпоративный сайт</span><span>2025</span></div>
+            <h3>Проект 02</h3>
+            <p>Название и описание проекта — замените на свои.</p>
+          </article>
+
+          <article class="card project reveal" style="--delay:160ms">
+            <a class="project__thumb thumb thumb--3" href="#contact" aria-label="Проект 03 — обсудить похожий проект">
+              <span class="thumb__shape thumb__shape--a"></span>
+              <span class="thumb__shape thumb__shape--b"></span>
+              <span class="thumb__label">Ваша работа</span>
+            </a>
+            <div class="project__meta"><span>Интернет-магазин</span><span>2025</span></div>
+            <h3>Проект 03</h3>
+            <p>Название и описание проекта — замените на свои.</p>
+          </article>
+
+          <article class="card project reveal">
+            <a class="project__thumb thumb thumb--4" href="#contact" aria-label="Проект 04 — обсудить похожий проект">
+              <span class="thumb__shape thumb__shape--a"></span>
+              <span class="thumb__shape thumb__shape--b"></span>
+              <span class="thumb__label">Ваша работа</span>
+            </a>
+            <div class="project__meta"><span>Редизайн</span><span>2024</span></div>
+            <h3>Проект 04</h3>
+            <p>Название и описание проекта — замените на свои.</p>
+          </article>
+
+          <article class="card project reveal" style="--delay:80ms">
+            <a class="project__thumb thumb thumb--5" href="#contact" aria-label="Проект 05 — обсудить похожий проект">
+              <span class="thumb__shape thumb__shape--a"></span>
+              <span class="thumb__shape thumb__shape--b"></span>
+              <span class="thumb__label">Ваша работа</span>
+            </a>
+            <div class="project__meta"><span>Промо-страница</span><span>2024</span></div>
+            <h3>Проект 05</h3>
+            <p>Название и описание проекта — замените на свои.</p>
+          </article>
+
+          <article class="card project reveal" style="--delay:160ms">
+            <a class="project__thumb thumb thumb--6" href="#contact" aria-label="Проект 06 — обсудить похожий проект">
+              <span class="thumb__shape thumb__shape--a"></span>
+              <span class="thumb__shape thumb__shape--b"></span>
+              <span class="thumb__label">Ваша работа</span>
+            </a>
+            <div class="project__meta"><span>Сайт-визитка</span><span>2024</span></div>
+            <h3>Проект 06</h3>
+            <p>Название и описание проекта — замените на свои.</p>
+          </article>
+        </div>
+
+        <p class="note reveal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5M12 7.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Карточки портфолио — заглушки. Поставьте сюда свои работы: поменяйте обложку, название, тип и год в <code>index.html</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== ЦЕНЫ ===================== -->
+    <section class="section section--soft" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span>Цены</p>
+          <h2 class="section__title reveal" id="pricing-title" style="--delay:80ms">Сколько стоит</h2>
+          <p class="section__lead reveal" style="--delay:160ms">
+            Цены ниже — примерные. Замените суммы и состав пакетов под себя.
+            Точную стоимость называю после брифа, потому что каждый проект разный.
+          </p>
+        </div>
+
+        <div class="grid grid--3 pricing">
+          <article class="card price reveal">
+            <h3 class="price__name">Лендинг</h3>
+            <p class="price__value">от 45 000 ₽</p>
+            <p class="price__hint">Примерная цена</p>
+            <ul class="price__list">
+              <li>Прототип и дизайн в Figma</li>
+              <li>Адаптив под телефон и компьютер</li>
+              <li>Вёрстка и подключение формы заявки</li>
+              <li>Помощь с доменом и хостингом</li>
+              <li>Срок: обычно 1–2 недели</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#contact">Рассчитать лендинг</a>
+          </article>
+
+          <article class="card price price--featured reveal" style="--delay:90ms">
+            <span class="price__badge">Частый выбор</span>
+            <h3 class="price__name">Сайт под ключ</h3>
+            <p class="price__value">от 90 000 ₽</p>
+            <p class="price__hint">Примерная цена</p>
+            <ul class="price__list">
+              <li>Структура, тексты и дизайн</li>
+              <li>До 6–8 страниц или блоков</li>
+              <li>Адаптив и быстрая загрузка</li>
+              <li>Подключение домена и хостинга</li>
+              <li>Две недели поддержки после запуска</li>
+            </ul>
+            <a class="btn btn--accent btn--block" href="#contact">Обсудить сайт</a>
+          </article>
+
+          <article class="card price reveal" style="--delay:180ms">
+            <h3 class="price__name">Интернет-магазин</h3>
+            <p class="price__value">от 140 000 ₽</p>
+            <p class="price__hint">Примерная цена</p>
+            <ul class="price__list">
+              <li>Каталог, категории и карточки товаров</li>
+              <li>Корзина и оформление заказа</li>
+              <li>Удобная админка для товаров</li>
+              <li>Оплата и доставка — по задаче</li>
+              <li>Обучение по управлению сайтом</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#contact">Рассчитать магазин</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ОТЗЫВЫ ===================== -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span>Отзывы</p>
+          <h2 class="section__title reveal" id="reviews-title" style="--delay:80ms">Что говорят клиенты</h2>
+          <p class="section__lead reveal" style="--delay:160ms">
+            Пока здесь заглушки. Замените их на настоящие отзывы — с именем, нишей и результатом.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card review reveal">
+            <span class="review__quote" aria-hidden="true">“</span>
+            <p class="review__text">Здесь будет настоящий отзыв клиента: с какой задачей пришёл, что получилось и как это помогло бизнесу.</p>
+            <footer class="review__author">
+              <span class="review__avatar" aria-hidden="true">ИК</span>
+              <span><strong>Имя клиента</strong><small>Ниша / должность</small></span>
+            </footer>
+          </article>
+
+          <article class="card review reveal" style="--delay:90ms">
+            <span class="review__quote" aria-hidden="true">“</span>
+            <p class="review__text">Здесь будет настоящий отзыв клиента о сроках, связи в процессе и результате после запуска сайта.</p>
+            <footer class="review__author">
+              <span class="review__avatar review__avatar--b" aria-hidden="true">ИК</span>
+              <span><strong>Имя клиента</strong><small>Ниша / должность</small></span>
+            </footer>
+          </article>
+
+          <article class="card review reveal" style="--delay:180ms">
+            <span class="review__quote" aria-hidden="true">“</span>
+            <p class="review__text">Здесь будет настоящий отзыв клиента. Можно добавить ссылку на его сайт или скриншот переписки.</p>
+            <footer class="review__author">
+              <span class="review__avatar review__avatar--c" aria-hidden="true">ИК</span>
+              <span><strong>Имя клиента</strong><small>Ниша / должность</small></span>
+            </footer>
+          </article>
+        </div>
+
+        <p class="note note--warn reveal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4l9 16H3L12 4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v4M12 16.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Это заглушки. Замените на настоящие отзывы клиентов — не публикуйте выдуманные.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section section--soft" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <div class="section__head section__head--center">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span>FAQ</p>
+          <h2 class="section__title reveal" id="faq-title" style="--delay:80ms">Частые вопросы</h2>
+        </div>
+
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary><span>Сколько времени занимает работа над сайтом?</span></summary>
+            <p>Зависит от объёма. Лендинг обычно занимает 1–2 недели, корпоративный сайт — 2–4 недели, интернет-магазин — дольше. Точный срок называю после брифа и фиксирую в договорённости.</p>
+          </details>
+
+          <details class="faq__item reveal" style="--delay:60ms">
+            <summary><span>Как проходит оплата?</span></summary>
+            <p>Обычно предоплата 50% перед началом работы и 50% после сдачи сайта. Для больших проектов можно разбить на этапы. Все условия обсуждаем заранее и записываем.</p>
+          </details>
+
+          <details class="faq__item reveal" style="--delay:120ms">
+            <summary><span>Что нужно от меня как от клиента?</span></summary>
+            <p>Рассказать о задаче и продукте, дать материалы: тексты, фото, логотип, примеры сайтов, которые нравятся. Если чего-то нет — помогу собрать и подскажу, что подготовить.</p>
+          </details>
+
+          <details class="faq__item reveal" style="--delay:180ms">
+            <summary><span>Сколько правок можно внести?</span></summary>
+            <p>На этапе дизайна правки входят в работу: улучшаем макет, пока он вам не понравится. После вёрстки тоже можно поправить детали. Главное — собрать все замечания одним списком, так быстрее.</p>
+          </details>
+
+          <details class="faq__item reveal" style="--delay:240ms">
+            <summary><span>Что с хостингом и доменом?</span></summary>
+            <p>Помогу выбрать и подключить домен и хостинг, оформить их на вас. Оплачиваются они отдельно, напрямую провайдеру. После запуска передаю все доступы и показываю, как всё устроено.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== КОНТАКТЫ ===================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="contact__info">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span>Контакты</p>
+          <h2 class="section__title reveal" id="contact-title" style="--delay:80ms">Расскажите о задаче</h2>
+          <p class="section__lead reveal" style="--delay:160ms">
+            Напишите пару слов о проекте: что за бизнес, какой сайт нужен и когда.
+            Отвечу и предложу решение. Бриф и созвон — бесплатно.
+          </p>
+
+          <div class="contact__links reveal" style="--delay:220ms">
+            <a class="contact__link" data-site-link="telegram" href="#" target="_blank" rel="noopener">
+              <span class="contact__link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M21 4L2.8 11.2c-.8.3-.8 1.4.1 1.7l4.6 1.5 1.7 5c.3.8 1.3.9 1.8.2l2.5-2.6 4.7 3.5c.7.5 1.7.1 1.9-.8L23 5.4c.2-1-.8-1.8-2-1.4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 14.5L19 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <span class="contact__link-text"><small>Telegram</small><strong data-site-text="telegram">@kanzaev_studio</strong></span>
+              <svg class="contact__link-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+
+            <a class="contact__link" data-site-link="email" href="#">
+              <span class="contact__link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="contact__link-text"><small>Почта</small><strong data-site-text="email">hello@kanzaev.studio</strong></span>
+              <svg class="contact__link-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="card form reveal" id="contact-form" novalidate style="--delay:160ms">
+          <div class="form__field">
+            <label for="f-name">Как вас зовут</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Например, Анна" required>
+            <p class="form__error" data-error-for="f-name"></p>
+          </div>
+
+          <div class="form__field">
+            <label for="f-contact">Контакт для связи</label>
+            <input id="f-contact" name="contact" type="text" placeholder="Telegram @username или email" required>
+            <p class="form__error" data-error-for="f-contact"></p>
+          </div>
+
+          <div class="form__field">
+            <label for="f-message">Задача</label>
+            <textarea id="f-message" name="message" rows="5" placeholder="Что за бизнес, какой сайт нужен, есть ли примеры и сроки" required></textarea>
+            <p class="form__error" data-error-for="f-message"></p>
+          </div>
+
+          <div class="form__actions">
+            <button class="btn btn--accent" type="submit" data-action="telegram">
+              Отправить в Telegram
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 4L2.8 11.2c-.8.3-.8 1.4.1 1.7l4.6 1.5 1.7 5c.3.8 1.3.9 1.8.2l2.5-2.6 4.7 3.5c.7.5 1.7.1 1.9-.8L23 5.4c.2-1-.8-1.8-2-1.4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="btn btn--ghost" type="submit" data-action="email">Отправить на почту</button>
+          </div>
+
+          <p class="form__hint">
+            Сайт отправит вас в Telegram или почтовый клиент с готовым текстом заявки.
+            Если Telegram не открылся — текст уже скопирован, просто вставьте его в чат.
+          </p>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== ПОДВАЛ ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo" href="#top" aria-label="Kanzaev Studio — наверх">
+            <span class="logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+                <rect width="32" height="32" rx="9" fill="currentColor"/>
+                <path d="M16 7v6M16 19v6M9.5 11.5l5.2 3M17.3 17.5l5.2 3M22.5 11.5l-5.2 3M14.7 17.5l-5.2 3" stroke="#0b0f05" stroke-width="2.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="logo__text" data-site="brand">Kanzaev Studio</span>
+          </a>
+          <p>Дизайн и разработка сайтов для бизнеса. Придумываю, рисую и собираю сайты, которые помогают продавать.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Разделы сайта">
+          <h4>Разделы</h4>
+          <a href="#services">Услуги</a>
+          <a href="#process">Как я работаю</a>
+          <a href="#work">Работы</a>
+          <a href="#pricing">Цены</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="footer__col">
+          <h4>Связь</h4>
+          <a data-site-link="telegram" href="#" target="_blank" rel="noopener">Telegram</a>
+          <a data-site-link="email" href="#">Почта</a>
+          <a href="#contact">Оставить заявку</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> <span data-site="brand">Kanzaev Studio</span>. Все права защищены.</span>
+        <span>Сделано с вниманием к деталям</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
